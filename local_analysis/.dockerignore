@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+outputs/
+logs/
+notebooks/
+.DS_Store
+.git/
